@@ -26,4 +26,4 @@ Where the following shortcodes represent the following standards:
 test methods for the reduction of photosensitive seizures. 
  - trace24 = [Proposed Photosenstive Epilepsy Guidelines](https://github.com/traceRERC/pseGuidelines) from the TRACE Rehabilitation Engineering Research Center (from [2024 Jordan \& Vanderheiden journal article](https://doi.org/10.1145/3694790))
  - wcag2 = [WCAG 2.2 Success Criterion 2.3.1](https://www.w3.org/TR/WCAG22/#three-flashes-or-below-threshold) Success Criterion 2.3.1 Three Flashes or Below Threshold. In Web Content Accessibility Guidelines (WCAG) 2.2.
- - nab_j = [NAB-J guidelines](https://www.j-ba.or.jp/category/broadcasting/jba103852). アニメーション等の映像手法に関するガイドライン \[Guidelines on video methods such as animation\] by Japan Broadcasting Corporation & Japan Commercial Broadcasters Association.
+ - nab_j = [NAB-J guidelines](https://j-ba.or.jp/stance/jba103852.html). アニメーション等の映像手法に関するガイドライン \[Guidelines on video methods such as animation\] by Japan Broadcasting Corporation & Japan Commercial Broadcasters Association.
