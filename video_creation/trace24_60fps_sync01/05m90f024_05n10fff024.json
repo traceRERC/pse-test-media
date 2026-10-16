@@ -1,0 +1,20 @@
+{
+    "framerate": 60,
+    "colormodel": "sRGBA",
+    "bgcolor": "(118,118,118,255)",
+    "pattern": [
+        {
+            "spatial": "../../area_patterns/combine_25pct_416x416/05m90.png",
+            "temporal_color": "../../lum_flash_patterns/60fps_rel_lum/f024_60fps_srgba.csv"
+        },
+        {
+            "spatial": "../../area_patterns/combine_25pct_416x416/05n10.png",
+            "temporal_color": "../../lum_flash_patterns/60fps_rel_lum/fff024_60fps_srgba.csv"
+        }
+    ],
+    "expected_result": {
+        "trace24": "fail"
+    },
+
+    "version": "1.0.0"
+}
